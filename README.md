@@ -41,34 +41,7 @@ You might know about `@module-federation/nextjs-mf`. Here is why we chose Multi-
 
 Here is how the applications are wired together. The **Host** acts as the main gateway, and it "stitches" the other applications together using **Rewrites**.
 
-```mermaid
-graph TD
-    User((User 👤))
-    
-    subgraph "Host Application (Port 3000)"
-        Host[Host Shell / Host Router]
-        Sidebar[Shared Sidebar]
-        Env[next.config.mjs]
-    end
-
-    subgraph "Remote Applications"
-        Dash[Dashboard App 🟢]
-        An[Analytics App 🟣]
-        Set[Settings App 🟠]
-    end
-
-    User -->|Visits localhost:3000| Host
-    
-    Host -->|Route: /| Host
-    Host -- "Rewrite: /dashboard/*" --> Dash
-    Host -- "Rewrite: /analytics/*" --> An
-    Host -- "Rewrite: /settings/*" --> Set
-
-    style Host fill:#2d3748,stroke:#fff,color:#fff
-    style Dash fill:#d1fae5,stroke:#047857
-    style An fill:#f3e8ff,stroke:#7e22ce
-    style Set fill:#ffedd5,stroke:#c2410c
-```
+![Generalized Architecture Diagram](file:///C:/Users/harip/.gemini/antigravity/brain/97a8d2c5-bed5-4c30-84f2-ae3039f70374/generic_mfe_architecture_1765561403423.png)
 
 <br>
 
