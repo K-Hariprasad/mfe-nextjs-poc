@@ -1,0 +1,23 @@
+{
+  "name": "next-mfe-poc",
+  "version": "1.0.0",
+  "description": "A Microfrontend Proof of Concept using Next.js App Router and Multi-Zones",
+  "author": "Hariprasad",
+  "license": "MIT",
+  "keywords": [
+    "nextjs",
+    "microfrontends",
+    "multi-zones",
+    "react"
+  ],
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=apps/host\" \"npm run dev --workspace=apps/dashboard\" \"npm run dev --workspace=apps/analytics\" \"npm run dev --workspace=apps/settings\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
