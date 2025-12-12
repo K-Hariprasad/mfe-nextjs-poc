@@ -41,7 +41,7 @@ You might know about `@module-federation/nextjs-mf`. Here is why we chose Multi-
 
 Here is how the applications are wired together. The **Host** acts as the main gateway, and it "stitches" the other applications together using **Rewrites**.
 
-![Generalized Architecture Diagram](file:///C:/Users/harip/.gemini/antigravity/brain/97a8d2c5-bed5-4c30-84f2-ae3039f70374/generic_mfe_architecture_1765561403423.png)
+![nextjs-mfe](https://github.com/user-attachments/assets/73132d63-f67e-4c72-a727-968fbb70dc70)
 
 <br>
 
