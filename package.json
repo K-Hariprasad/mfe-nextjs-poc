@@ -12,7 +12,8 @@
   ],
   "private": true,
   "workspaces": [
-    "apps/*"
+    "apps/*",
+    "packages/*"
   ],
   "scripts": {
     "dev": "concurrently \"npm run dev --workspace=apps/host\" \"npm run dev --workspace=apps/dashboard\" \"npm run dev --workspace=apps/analytics\" \"npm run dev --workspace=apps/settings\""
